@@ -1,0 +1,10 @@
+{
+  "job_description": "Python, SQL, Docker, and REST APIs",
+  "relevance_judgments": {
+    "strong": 1,
+    "medium": 1,
+    "weak": 0
+  },
+  "baseline_ranking": ["strong", "medium", "weak"],
+  "semantic_ranking": ["strong", "medium", "weak"]
+}

@@ -159,6 +159,16 @@ ENV/
 env.bak/
 venv.bak/
 
+# ResumeIQ application data
+frontend/node_modules/
+frontend/dist/
+backend/target/
+uploads/
+*.db
+*.sqlite
+model_weights/
+models/
+
 # Conda environments
 conda-meta/
 
